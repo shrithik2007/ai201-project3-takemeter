@@ -1,0 +1,95 @@
+{
+  "model": "distilbert-base-uncased",
+  "labels": [
+    "analysis",
+    "hot_take",
+    "reaction",
+    "meta_joke"
+  ],
+  "hyperparameters": {
+    "epochs": 3.0,
+    "learning_rate": 2e-05,
+    "batch_size": 8,
+    "seed": 42,
+    "max_length": 192
+  },
+  "split_sizes": {
+    "train": 140,
+    "validation": 30,
+    "test": 30
+  },
+  "label_distribution": {
+    "analysis": 50,
+    "hot_take": 50,
+    "reaction": 50,
+    "meta_joke": 50
+  },
+  "fine_tuned": {
+    "accuracy": 0.7333333333333333,
+    "classification_report": {
+      "analysis": {
+        "precision": 0.5714285714285714,
+        "recall": 1.0,
+        "f1-score": 0.7272727272727273,
+        "support": 8.0
+      },
+      "hot_take": {
+        "precision": 0.6666666666666666,
+        "recall": 0.2857142857142857,
+        "f1-score": 0.4,
+        "support": 7.0
+      },
+      "reaction": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 7.0
+      },
+      "meta_joke": {
+        "precision": 0.8333333333333334,
+        "recall": 0.625,
+        "f1-score": 0.7142857142857143,
+        "support": 8.0
+      },
+      "accuracy": 0.7333333333333333,
+      "macro avg": {
+        "precision": 0.7678571428571429,
+        "recall": 0.7276785714285714,
+        "f1-score": 0.7103896103896105,
+        "support": 30.0
+      },
+      "weighted avg": {
+        "precision": 0.7634920634920636,
+        "recall": 0.7333333333333333,
+        "f1-score": 0.7110822510822511,
+        "support": 30.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        2,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        7,
+        0
+      ],
+      [
+        2,
+        1,
+        0,
+        5
+      ]
+    ]
+  }
+}
